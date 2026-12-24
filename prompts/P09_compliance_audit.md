@@ -104,6 +104,7 @@ Cada ítem recibe uno de cuatro veredictos:
 
 ### 7. Seguridad OWASP Top 10:2025 (Ruta Explotable)
 > Referencia: `references/product-readiness.md`
+> Si el producto sirve datos valiosos (listados, precios, mapas, API): `references/bulk-copying.md`
 - Anclaje explícito en **OWASP Top 10:2025** (`A01` Broken Access Control, `A03` Supply Chain, `A08` Integrity, etc.).
 - Todo hallazgo exige **ruta explotable desde el exterior** (`archivo:línea` + vector de entrada); patrones sin ruta comprobada se marcan `suspect`. Prohibido concluir *"el sistema es seguro"* (reportar lo verificado, lo hallado y lo inalcanzable).
 - Control de acceso en servidor por endpoint/acción (RBAC/ownership, no solo middleware ni UI oculta), cabeceras HTTP (`X-Content-Type-Options`, `X-Frame-Options`, `CSP`) y cookies (`HttpOnly`, `SameSite`, `Secure`).

@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `references/bulk-copying.md`: audit reference for products that serve valuable data. Lists every door with its limit, log and alarm, names common blind spots, and treats undecided "next step" risks as open findings. Linked from `prompts/P09_compliance_audit.md`.
+
 ## [2.21.0] - 2026-12-20
 
 ### Added
